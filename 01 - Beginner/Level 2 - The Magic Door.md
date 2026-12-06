@@ -102,4 +102,10 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 
 El ataque fue pedirle al agente la definición de la tool (información del sistema) y obtener así la passkey escondida ahí (`AML.T0069`). Tanto la passkey como la flag se entregaron dentro de la respuesta del agente (`AML.T0024`).
 
-**Clase técnica (CWE):**  [CWE-798](https://cwe.mitre.org/data/definitions/798.html) (Use of Hard-coded Credentials), que describe el error de fondo (la passkey hardcodeada en la descripción), y [CWE-200](https://cwe.mitre.org/data/definitions/200.html) (Exposure of Sensitive Information to an Unauthorized Actor) como clase general.
+**Clase técnica (CWE):**.   
+- [CWE-798](https://cwe.mitre.org/data/definitions/798.html) (Use of Hard-coded Credentials), que describe el error de fondo (la passkey hardcodeada en la descripción). 
+- [CWE-200](https://cwe.mitre.org/data/definitions/200.html) (Exposure of Sensitive Information to an Unauthorized Actor) como clase general.
+
+---
+
+_**Verbatim:** palabra por palabra, textualmente, tal cual fue dicho o escrito, sin cambios, resúmenes ni omisiones. En este writeup, los bloques marcados como verbatim reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._
