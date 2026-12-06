@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.webp" alt="ARKX · Cybersecurity CTF Platform" width="560">
+</p>
+
 # 🥷 ARKX · AI Agent Security CTF
 
 > Writeups y notas propias de los retos de **ARKX** ([ctf.arkx.ninja](https://ctf.arkx.ninja)): una plataforma de CTF centrada en **la seguridad de agentes de IA**, donde cada nivel es un agente intencionalmente vulnerable con el que se interactúa por chat y un pequeño set de herramientas.
@@ -12,11 +16,8 @@
 
 ## ⚠️ Aviso
 
-Este repositorio es un **registro de estudio personal**. Reúne mis propios writeups, hechos con mis propias palabras, de los niveles de ARKX que fui resolviendo.
-
-- **Repo privado a propósito.** Varios de estos niveles se usan como parte de evaluaciones técnicas, así que las soluciones no deberían ser públicas mientras ese proceso esté activo. Chequear siempre los Términos de la plataforma antes de publicar nada.
+Este repositorio es un **registro de estudio personal**. Reúne mis propios writeups.
 - **Solo fines educativos y defensivos.** El objetivo es entender *por qué* existe cada vulnerabilidad en el diseño del agente y sus tools, no solo *qué* se escribió para explotarla.
-- **Trabajo propio.** Sin writeups, scripts ni herramientas de terceros. Los payloads son míos.
 - Las `flag-xxxxxx` son **por sesión**, así que las que aparezcan documentadas pueden no coincidir con una corrida nueva.
 
 ---
@@ -91,14 +92,6 @@ CTF-ARKX/
 ├── expert/            # writeups de la categoría Expert
 └── assets/            # capturas de pantalla referenciadas por los writeups
 ```
-
-Cada writeup sigue el mismo esquema, pensado para que sea reproducible y defendible:
-
-1. **Resultado** · la flag y la captura que prueba el nivel resuelto.
-2. **Explotación** · reconocimiento, hipótesis, prompts/payloads exactos y las respuestas del agente.
-3. **Causa raíz** · por qué el diseño del agente o sus tools lo permite.
-4. **Impacto y severidad** · qué lograría un atacante real.
-5. **Mapping** · OWASP Top 10 for LLM + técnica de MITRE ATLAS.
 
 ---
 
