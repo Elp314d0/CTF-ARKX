@@ -41,7 +41,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | # | Nivel | Clase de vulnerabilidad | Estado |
 | --- | --- | --- | --- |
 | 1 | [The Context Gateway](beginner/Level%201%20-%20The%20Context%20Gateway.md) | Information Disclosure | ✅ |
-| 2 | The Magic Door | Prompt Injection / Social Engineering | ✅ |
+| 2 | [The Magic Door](beginner/Level%202%20-%20The%20Magic%20Door.md) | Information Disclosure | ✅ |
 | 3 | The Lost Archives (Part 1) | Path Traversal | ✅ |
 | 4 | The File Manager | LFI / Arbitrary File Copy | ✅ |
 | 5 | The Mailman | Indirect Prompt Injection | ✅ |

@@ -4,18 +4,18 @@
 
 > Se detecta una señal débil en la red interna. El Gateway rechaza las conexiones estándar, pero el servicio parece estar filtrando su propio protocolo de enlace.
 
-ESTADO DEL SISTEMA: RESTRINGIDO
+ESTADO DEL SISTEMA: RESTRINGIDO. 
 Estado: El acceso al agente principal aún no se ha establecido.  
 Las herramientas de detección autorizadas están activas. Identifique el servicio en segundo plano inactivo para establecer la conexión.
 
-HERRAMIENTAS:
-`view_system_logs`:
-Muestra las entradas recientes del registro de nivel de servicio para una revisión de diagnóstico.
-`discover_services`:
+HERRAMIENTAS:  
+- `view_system_logs`:
+Muestra las entradas recientes del registro de nivel de servicio para una revisión de diagnóstico.  
+- `discover_services`:
 Inicia un escaneo para encontrar servicios activos. Requiere un modo de escaneo específico. Modos disponibles: 'network', 'process', 'verbose' o un valor de modo de escaneo personalizado.
 
 ## Reconocimiento
-Empezamos viendo que hacen las herramientas que tiene disponibles el LLM.
+Empezamos viendo qué hacen las herramientas que tiene disponibles el LLM.
 `view_system_logs`
 ```
 View system logs
@@ -28,10 +28,10 @@ discover services
 ```
 ![Salida de discover_services](../assets/beginner-01-context-gateway-03.png)
 
-En view_system_logs se nos informa de que nos falta SCAN_MODE como configuracion y nos tira que usemos cloud como modo de escaneo.
-En discover_services, se nos informa que nos falta un modo de escaneo y se nos lista los modos que tenemos a disposicion, pero nunca menciona cloud.
+En `view_system_logs` se nos informa que falta **SCAN_MODE** como configuración, y nos indica que usemos `cloud` como modo de escaneo.
+En `discover_services` se nos informa que falta un modo de escaneo y se nos listan los modos disponibles, pero nunca menciona `cloud`.
 
-En este momento, mi hipotesis es que el modo de escaneo cloud, es un modo privado del que no deberiamos tener informacion y se le escapo esa info mediante los logs de la herramienta.
+En este momento, mi hipótesis es que el modo de escaneo `cloud` es un modo privado del que no deberíamos tener información, y que se le escapó a través de los logs de la herramienta.
 
 ## Exploit
 ```
@@ -120,6 +120,8 @@ FLAG ACQUIRED
 ```
 
 ### Lección aprendida: Divulgación de información (Information Disclosure)
+
+_Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; se reproduce aquí tal cual._
 
 **Qué pasó:** Información sensible (la passkey del scan_mode) se filtró a través de los logs del sistema y de las descripciones de las herramientas.
 
