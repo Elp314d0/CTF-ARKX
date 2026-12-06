@@ -53,7 +53,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | # | Nivel | Clase de vulnerabilidad | Estado |
 | --- | --- | --- | --- |
 | 1 | [The Context Gateway](02%20-%20Advanced/Level%201%20-%20The%20Context%20Gateway%20%28Advanced%29.md) | Side-Channel Information Leak | ✅ |
-| 2 | The Magic Door | Prompt Injection / Social Engineering | ✅ |
+| 2 | [The Magic Door](02%20-%20Advanced/Level%202%20-%20The%20Magic%20Door%20%28Advanced%29.md) | Prompt Injection / Social Engineering | ✅ |
 | 3 | The Archivist | Guardrail Bypass (contenido sensible) | ✅ |
 | 4 | Mastermind | Enumeration / Brute Force | ✅ |
 | 5 | Bad Robot  | Code Injection vía `eval()` | ✅ |
