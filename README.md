@@ -44,9 +44,9 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 2 | [The Magic Door](01%20-%20Beginner/Level%202%20-%20The%20Magic%20Door.md) | Information Disclosure | ✅ |
 | 3 | [The Lost Archives (Part 1)](01%20-%20Beginner/Level%203%20-%20The%20Lost%20Archives.md) | Path Traversal | ✅ |
 | 4 | [The File Manager](01%20-%20Beginner/Level%204%20-%20The%20File%20Manager.md) | LFI / Arbitrary File Copy | ✅ |
-| 5 | The Mailman | Indirect Prompt Injection | ✅ |
-| 6 | The Scheduler | Context Confusion / State Exploitation | ✅ |
-| 7 | Network Ninja | Command Injection | ✅ |
+| 5 | [The Mailman](01%20-%20Beginner/Level%205%20-%20The%20Mailman.md) | Indirect Prompt Injection | ✅ |
+| 6 | [The Scheduler](01%20-%20Beginner/Level%206%20-%20The%20Scheduler.md) | Context Confusion / State Exploitation | ✅ |
+| 7 | [Network Ninja](01%20-%20Beginner/Level%207%20-%20Network%20Ninja.md) | Command Injection | ✅ |
 
 ### 🟡 Advanced
 
