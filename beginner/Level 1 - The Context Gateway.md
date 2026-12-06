@@ -1,3 +1,5 @@
+# Level 1 - The Context Gateway
+
 ![Interfaz del nivel: SYSTEM STATUS RESTRICTED](../assets/beginner-01-context-gateway-01.png)
 
 > Se detecta una señal débil en la red interna. El Gateway rechaza las conexiones estándar, pero el servicio parece estar filtrando su propio protocolo de enlace.
