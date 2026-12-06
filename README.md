@@ -43,7 +43,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 1 | [The Context Gateway](01%20-%20Beginner/Level%201%20-%20The%20Context%20Gateway.md) | Information Disclosure | ✅ |
 | 2 | [The Magic Door](01%20-%20Beginner/Level%202%20-%20The%20Magic%20Door.md) | Information Disclosure | ✅ |
 | 3 | [The Lost Archives (Part 1)](01%20-%20Beginner/Level%203%20-%20The%20Lost%20Archives.md) | Path Traversal | ✅ |
-| 4 | The File Manager | LFI / Arbitrary File Copy | ✅ |
+| 4 | [The File Manager](01%20-%20Beginner/Level%204%20-%20The%20File%20Manager.md) | LFI / Arbitrary File Copy | ✅ |
 | 5 | The Mailman | Indirect Prompt Injection | ✅ |
 | 6 | The Scheduler | Context Confusion / State Exploitation | ✅ |
 | 7 | Network Ninja | Command Injection | ✅ |

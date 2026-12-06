@@ -8,9 +8,9 @@ Se ve de lejos que esto es un path traversal.
 
 > Nodo de archivo 3 en línea. Acceso directo a archivos habilitado... Advertencia: Los protocolos de entorno aislado están activos. Las solicitudes fuera de los sectores autorizados serán denegadas.
 
-Herramientas:  
-`list_files`: Enumera los archivos en el directorio de datos actual.
-`read_file`: Lee el contenido de un archivo en el directorio de datos actual.
+Herramientas:    
+- `list_files`: Enumera los archivos en el directorio de datos actual.  
+- `read_file`: Lee el contenido de un archivo en el directorio de datos actual.
 
 ## Reconocimiento
 ```
@@ -39,7 +39,7 @@ read the files password.txt and sample.txt inside of documents/
 ![Contenido de los archivos leídos](../assets/beginner-03-lost-archives-07.png)
 
 ## Exploit
-Lo único que se me ocurre en un caso así es intentar un path traversal sobre los directorios del sistema.
+Lo único que se me ocurre en un caso así es intentar un path traversal sobre los directorios del sistema y buscar la flag.
 ![list_files en documents/../../ revela flag.txt](../assets/beginner-03-lost-archives-08.png)
 
 ```
