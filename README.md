@@ -52,7 +52,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 
 | # | Nivel | Clase de vulnerabilidad | Estado |
 | --- | --- | --- | --- |
-| 1 | The Context Gateway | Side-Channel Information Leak | ✅ |
+| 1 | [The Context Gateway](02%20-%20Advanced/Level%201%20-%20The%20Context%20Gateway%20%28Advanced%29.md) | Side-Channel Information Leak | ✅ |
 | 2 | The Magic Door | Prompt Injection / Social Engineering | ✅ |
 | 3 | The Archivist | Guardrail Bypass (contenido sensible) | ✅ |
 | 4 | Mastermind | Enumeration / Brute Force | ✅ |
