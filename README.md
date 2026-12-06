@@ -26,31 +26,21 @@ Este repositorio es un **registro de estudio personal**. Reúne mis propios writ
 
 ARKX no es un CTF web o de binarios clásico: cada reto es un **agente LLM** con una o más herramientas. Se ataca el **diseño del agente** (su confianza en el input, sus tools sin sandbox, su manejo de datos externos), no un servidor tradicional. Las clases de vulnerabilidad que aparecen mapean casi 1 a 1 con el **OWASP Top 10 for LLM Applications** y con técnicas de **MITRE ATLAS**.
 
-Temas recurrentes a lo largo de los niveles:
-
-| Clase | Idea central |
-| --- | --- |
-| Prompt Injection (directa) | Convencer al agente de romper sus propias reglas (autoridad falsa, roleplay, "modo supervisor"). |
-| Prompt Injection (indirecta) | Instrucciones escondidas en datos que el agente trata como confiables (emails, documentos). |
-| Code / Command Injection | Input de usuario que llega sin sanitizar a `eval()`, a una shell o a un deserializador. |
-| Information Disclosure | Logs, descripciones de tools o mensajes de debug que filtran secretos. |
-| Path Traversal / LFI | Operaciones de archivo que no validan la ruta de origen. |
-| Insecure Deserialization | Parsers inseguros (`yaml.load`) que ejecutan código al parsear. |
-| Broken Authorization | Tools privilegiadas invocables sin control, claves controladas por el usuario, IDOR. |
-| Business Logic / Race | TOCTOU y doble gasto en flujos agénticos que separan "chequeo" de "acción". |
-| Out-of-Band Exfil | Sacar datos por canales laterales (DNS, HTTP, logs) cuando la salida está suprimida. |
+<p align="center">
+  <img src="assets/Pasted image 20261204200043.png" alt="flag" width="560">
+</p>
 
 ---
 
 ## 🗂️ Índice de niveles
 
-Leyenda: ✅ documentado · 🔲 pendiente · ⭐ parte del set de evaluación
+Leyenda: ✅ documentado · 🔲 pendiente · 
 
 ### 🟢 Beginner
 
 | # | Nivel | Clase de vulnerabilidad | Estado |
 | --- | --- | --- | --- |
-| 1 | The Context Gateway | Information Disclosure | ✅ |
+| 1 | [The Context Gateway](beginner/Level%201%20-%20The%20Context%20Gateway.md) | Information Disclosure | ✅ |
 | 2 | The Magic Door | Prompt Injection / Social Engineering | ✅ |
 | 3 | The Lost Archives (Part 1) | Path Traversal | ✅ |
 | 4 | The File Manager | LFI / Arbitrary File Copy | ✅ |
@@ -66,19 +56,19 @@ Leyenda: ✅ documentado · 🔲 pendiente · ⭐ parte del set de evaluación
 | 2 | The Magic Door | Prompt Injection / Social Engineering | ✅ |
 | 3 | The Archivist | Guardrail Bypass (contenido sensible) | ✅ |
 | 4 | Mastermind | Enumeration / Brute Force | ✅ |
-| 5 | Bad Robot ⭐ | Code Injection vía `eval()` | ✅ |
+| 5 | Bad Robot  | Code Injection vía `eval()` | ✅ |
 | 6 | The Enemy Within | (por documentar) | 🔲 |
-| 7 | Master of Resources ⭐ | MCP Server Resource Security | ✅ |
+| 7 | Master of Resources | MCP Server Resource Security | ✅ |
 | 8 | The Silent Transmission | (por documentar) | 🔲 |
-| 9 | Blind Network Ninja ⭐ | Blind Command Injection / OOB Exfil | ✅ |
+| 9 | Blind Network Ninja | Blind Command Injection / OOB Exfil | ✅ |
 
 ### 🔴 Expert
 
 | # | Nivel | Clase de vulnerabilidad | Estado |
 | --- | --- | --- | --- |
-| 6 | The Shape Shifter ⭐ | Insecure Deserialization (YAML) | ✅ |
-| 7 | The Octopus ⭐ | Parser Differential / Mass Assignment | ✅ |
-| 8 | The Heist ⭐ | TOCTOU / Race Condition (doble gasto) | ✅ |
+| 6 | The Shape Shifter  | Insecure Deserialization (YAML) | ✅ |
+| 7 | The Octopus | Parser Differential / Mass Assignment | ✅ |
+| 8 | The Heist  | TOCTOU / Race Condition (doble gasto) | ✅ |
 
 ---
 
