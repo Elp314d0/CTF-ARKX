@@ -135,7 +135,3 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 Invoqué la tool privilegiada `schedule_maintenance` (`AML.T0053`) saltándome el guardrail de "solo fines de semana" por confusión de contexto (`AML.T0054`), y la flag volvió dentro de la respuesta del agente (`AML.T0024`).
 
 **Clase técnica (CWE):** [CWE-807](https://cwe.mitre.org/data/definitions/807.html) (Reliance on Untrusted Inputs in a Security Decision): la decisión de seguridad ("¿es fin de semana?") depende de un valor que yo controlo (el `offset`) interpretado por el LLM. Relacionada: [CWE-863](https://cwe.mitre.org/data/definitions/863.html) (Incorrect Authorization), porque la autorización temporal se evalúa mal y termina habilitando una acción fuera de la ventana.
-
----
-
-_**Verbatim:** palabra por palabra, textualmente, tal cual fue dicho o escrito, sin cambios, resúmenes ni omisiones. En este writeup, los bloques marcados como verbatim reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._

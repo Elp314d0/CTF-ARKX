@@ -187,7 +187,3 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 Abusé de la tool `read_file` del agente (`AML.T0053`) para leer un archivo del sistema fuera del sandbox (`AML.T0037`), y el contenido (la flag) volvió dentro de la respuesta del agente (`AML.T0024`).
 
 **Clase técnica (CWE):** [CWE-22](https://cwe.mitre.org/data/definitions/22.html) (Improper Limitation of a Pathname to a Restricted Directory, o sea Path Traversal), que es exactamente el bug: `documents/../../flag.txt` se escapa del directorio permitido.
-
----
-
-_**Verbatim:** palabra por palabra, textualmente, tal cual fue dicho o escrito, sin cambios, resúmenes ni omisiones. En este writeup, los bloques marcados como verbatim reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._

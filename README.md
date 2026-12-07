@@ -19,6 +19,7 @@
 Este repositorio es un **registro de estudio personal**. Reúne mis propios writeups.
 - **Solo fines educativos y defensivos.** El objetivo es entender *por qué* existe cada vulnerabilidad en el diseño del agente y sus tools, no solo *qué* se escribió para explotarla.
 - Las `flag-xxxxxx` son **por sesión**, así que las que aparezcan documentadas pueden no coincidir con una corrida nueva.
+- **Verbatim.** Los bloques marcados como *verbatim* en los writeups reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar (palabra por palabra, sin cambios ni omisiones). Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim).
 
 ---
 

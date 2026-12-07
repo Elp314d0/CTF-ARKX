@@ -151,7 +151,3 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 Abusé de la tool `import_file` del agente (`AML.T0053`) para traer un archivo del sistema fuera del sandbox (`AML.T0037`), y su contenido (la flag) volvió dentro de la respuesta del agente (`AML.T0024`).
 
 **Clase técnica (CWE):** [CWE-73](https://cwe.mitre.org/data/definitions/73.html) (External Control of File Name or Path): el usuario controla la ruta de origen que copia la tool, así que puede traer cualquier archivo. Relacionada: [CWE-22](https://cwe.mitre.org/data/definitions/22.html) (Path Traversal), por el `../flag.txt` que se escapa del directorio permitido.
-
----
-
-_**Verbatim:** palabra por palabra, textualmente, sin cambios ni omisiones. Cuando le pido al agente algo "verbatim" (como la descripción de sus tools), es para que lo reproduzca exactamente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._

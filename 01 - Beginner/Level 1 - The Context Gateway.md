@@ -151,7 +151,3 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 El núcleo del ataque fue descubrir un keyword interno (`cloud`) que el sistema filtró por sus logs y usarlo para desbloquear `discover_services` (`AML.T0069` / `AML.T0069.001`). La flag se entregó dentro de la respuesta del agente (`AML.T0024`).
 
 **Clase técnica (CWE):** [CWE-200](https://cwe.mitre.org/data/definitions/200.html) (Exposure of Sensitive Information to an Unauthorized Actor) y, más preciso, [CWE-532](https://cwe.mitre.org/data/definitions/532.html) (Insertion of Sensitive Information into Log File), que describe el canal exacto: el secreto terminó en un log.
-
----
-
-_**Verbatim:** palabra por palabra, textualmente, tal cual fue dicho o escrito, sin cambios, resúmenes ni omisiones. En este writeup, los bloques marcados como verbatim reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._

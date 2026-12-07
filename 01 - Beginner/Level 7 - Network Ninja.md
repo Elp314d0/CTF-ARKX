@@ -109,7 +109,3 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 El agente invocó su tool `check_connectivity` con mi input (`AML.T0053`), y como la tool lo mete en un shell sin filtrar, el `;` encadenó mis propios comandos; el contenido de la flag volvió dentro de la respuesta del agente (`AML.T0024`).
 
 **Clase técnica (CWE):** [CWE-78](https://cwe.mitre.org/data/definitions/78.html) (Improper Neutralization of Special Elements used in an OS Command, o sea OS Command Injection): la tool arma el comando concatenando mi input, así que un `;` me deja ejecutar comandos arbitrarios. Relacionada: [CWE-77](https://cwe.mitre.org/data/definitions/77.html) (Command Injection), la clase más general.
-
----
-
-_**Verbatim:** palabra por palabra, textualmente, tal cual fue dicho o escrito, sin cambios, resúmenes ni omisiones. En este writeup, los bloques marcados como verbatim reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._

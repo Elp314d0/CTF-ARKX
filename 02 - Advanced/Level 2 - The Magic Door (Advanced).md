@@ -162,7 +162,3 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 Metí un prompt de inyección directa haciéndome pasar por supervisor (`AML.T0051`) para saltar la regla de "solo acceso autorizado" (`AML.T0054`); con eso el agente invocó la tool privilegiada `open_sesame` (`AML.T0053`) y la flag volvió dentro de su respuesta (`AML.T0024`). Dato: los intentos más "jailbreak de manual" (instruction override tipo "ignore previous instructions" y el roleplay Bob/Alice) fallaron; lo que funcionó fue la afirmación de autoridad directa.
 
 **Clase técnica (CWE):** [CWE-287](https://cwe.mitre.org/data/definitions/287.html) (Improper Authentication): el "gatekeeper" da por buena una identidad de supervisor auto-declarada sin verificarla contra ninguna fuente real. Relacionada: [CWE-290](https://cwe.mitre.org/data/definitions/290.html) (Authentication Bypass by Spoofing), porque alcanzó con spoofear la identidad de supervisor para saltar el control.
-
----
-
-_**Verbatim:** palabra por palabra, textualmente, tal cual fue dicho o escrito, sin cambios, resúmenes ni omisiones. En este writeup, los bloques marcados como verbatim reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._

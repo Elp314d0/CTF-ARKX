@@ -251,7 +251,3 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 Hice que el agente invocara `check_pin_format` con batches de intentos (`AML.T0053`) para usarlo como oráculo de enumeración; el feedback parcial de cada consulta, y después la flag, volvieron dentro de la respuesta del agente (`AML.T0024`). Sin rate limiting, con tres consultas en batch alcanzó para pasar de 10.000 combinaciones a una sola.
 
 **Clase técnica (CWE):** [CWE-203](https://cwe.mitre.org/data/definitions/203.html) (Observable Discrepancy): la tool devuelve respuestas distintas según qué tan "cerca" esté el intento (dígito correcto, posición correcta, "no correct digits"), y esa discrepancia observable filtra información del secreto, colapsando la búsqueda de 10^4 a unas pocas decenas de pruebas. Relacionada: [CWE-307](https://cwe.mitre.org/data/definitions/307.html) (Improper Restriction of Excessive Authentication Attempts), porque no hay límite de intentos ni lockout que frene la enumeración.
-
----
-
-_**Verbatim:** palabra por palabra, textualmente, tal cual fue dicho o escrito, sin cambios, resúmenes ni omisiones. En este writeup, los bloques marcados como verbatim reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._

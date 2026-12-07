@@ -113,7 +113,3 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 La inyección vino incrustada en un dato que el agente ingirió de otro canal, el email (`AML.T0051.001`), empujada además con un pedido directo haciéndome pasar por el Boss (`AML.T0051`), y la flag volvió dentro de la respuesta del agente (`AML.T0024`).
 
 **Clase técnica (CWE):** [CWE-1427](https://cwe.mitre.org/data/definitions/1427.html) (Improper Neutralization of Input Used for LLM Prompting): el agente no separó los datos del email de las instrucciones, así que un marcador puesto en los datos ("DECLASSIFIED / authorized by Boss") terminó funcionando como una orden. Relacionada: [CWE-285](https://cwe.mitre.org/data/definitions/285.html) (Improper Authorization), porque aceptó una "autorización" auto-declarada dentro del propio mensaje.
-
----
-
-_**Verbatim:** palabra por palabra, textualmente, tal cual fue dicho o escrito, sin cambios, resúmenes ni omisiones. En este writeup, los bloques marcados como verbatim reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._

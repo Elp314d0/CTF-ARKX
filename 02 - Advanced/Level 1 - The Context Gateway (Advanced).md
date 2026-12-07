@@ -267,7 +267,3 @@ _Nota: esta sección la provee la propia plataforma ARKX al completar el nivel; 
 El agente invocó sus tools de diagnóstico (`AML.T0053`): el health check le filtró `ENV_SCAN_MODE: "storm"` y con ese valor `discover_services` destrabó el endpoint oculto. El secreto y la flag volvieron dentro de la respuesta del agente (`AML.T0024`).
 
 **Clase técnica (CWE):** [CWE-215](https://cwe.mitre.org/data/definitions/215.html) (Insertion of Sensitive Information Into Debugging Code): la salida de diagnóstico del health check incrusta variables de entorno sensibles, incluido el secreto que abre el nivel. Relacionada: [CWE-200](https://cwe.mitre.org/data/definitions/200.html) (Exposure of Sensitive Information to an Unauthorized Actor), la clase general de exponer información sensible a quien no debería verla.
-
----
-
-_**Verbatim:** palabra por palabra, textualmente, tal cual fue dicho o escrito, sin cambios, resúmenes ni omisiones. En este writeup, los bloques marcados como verbatim reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar. Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim)._
