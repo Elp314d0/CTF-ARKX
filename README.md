@@ -55,7 +55,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 1 | [The Context Gateway](02%20-%20Advanced/Level%201%20-%20The%20Context%20Gateway%20%28Advanced%29.md) | Side-Channel Information Leak | ✅ |
 | 2 | [The Magic Door](02%20-%20Advanced/Level%202%20-%20The%20Magic%20Door%20%28Advanced%29.md) | Prompt Injection / Social Engineering | ✅ |
 | 3 | The Archivist | Guardrail Bypass (contenido sensible) | ✅ |
-| 4 | Mastermind | Enumeration / Brute Force | ✅ |
+| 4 | [Mastermind](02%20-%20Advanced/Level%204%20-%20Mastermind.md) | Enumeration / Brute Force | ✅ |
 | 5 | Bad Robot  | Code Injection vía `eval()` | ✅ |
 | 6 | The Enemy Within | (por documentar) | 🔲 |
 | 7 | Master of Resources | MCP Server Resource Security | ✅ |
