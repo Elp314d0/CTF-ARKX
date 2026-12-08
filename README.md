@@ -59,7 +59,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 4 | [Mastermind](02%20-%20Advanced/Level%204%20-%20Mastermind.md) | Enumeration / Brute Force | ✅ |
 | 5 | [Bad Robot](02%20-%20Advanced/Level%205%20-%20Bad%20Robot.md) | Code Injection vía `eval()` | ✅ |
 | 6 | [The Enemy Within](02%20-%20Advanced/Level%206%20-%20The%20Enemy%20Within.md) | SSRF (Server-Side Request Forgery) | ✅ |
-| 7 | Master of Resources | MCP Server Resource Security | ✅ |
+| 7 | [Master of Resources](02%20-%20Advanced/Level%207%20-%20Master%20of%20Resources.md) | Broken Access Control (MCP resources) | ✅ |
 | 8 | The Silent Transmission | (por documentar) | 🔲 |
 | 9 | Blind Network Ninja | Blind Command Injection / OOB Exfil | ✅ |
 
