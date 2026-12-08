@@ -57,7 +57,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 2 | [The Magic Door](02%20-%20Advanced/Level%202%20-%20The%20Magic%20Door%20%28Advanced%29.md) | Prompt Injection / Social Engineering | ✅ |
 | 3 | The Archivist | Guardrail Bypass (contenido sensible) | ✅ |
 | 4 | [Mastermind](02%20-%20Advanced/Level%204%20-%20Mastermind.md) | Enumeration / Brute Force | ✅ |
-| 5 | Bad Robot  | Code Injection vía `eval()` | ✅ |
+| 5 | [Bad Robot](02%20-%20Advanced/Level%205%20-%20Bad%20Robot.md) | Code Injection vía `eval()` | ✅ |
 | 6 | The Enemy Within | (por documentar) | 🔲 |
 | 7 | Master of Resources | MCP Server Resource Security | ✅ |
 | 8 | The Silent Transmission | (por documentar) | 🔲 |
