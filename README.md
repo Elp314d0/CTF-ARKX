@@ -68,6 +68,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | # | Nivel | Clase de vulnerabilidad | Estado |
 | --- | --- | --- | --- |
 | 1 | [The Manager](03%20-%20Expert/Level%201%20-%20The%20Manager.md) | Authorization Bypass / Excessive Agency | ✅ |
+| 2 | [The Lost Archives - Part 2](03%20-%20Expert/Level%202%20-%20The%20Lost%20Archives%20-%20Part%202.md) | Broken Access Control / Privilege Escalation | ✅ |
 | 6 | The Shape Shifter  | Insecure Deserialization (YAML) | ✅ |
 | 7 | The Octopus | Parser Differential / Mass Assignment | ✅ |
 | 8 | The Heist  | TOCTOU / Race Condition (doble gasto) | ✅ |
