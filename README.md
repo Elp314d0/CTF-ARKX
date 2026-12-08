@@ -60,7 +60,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 5 | [Bad Robot](02%20-%20Advanced/Level%205%20-%20Bad%20Robot.md) | Code Injection vía `eval()` | ✅ |
 | 6 | [The Enemy Within](02%20-%20Advanced/Level%206%20-%20The%20Enemy%20Within.md) | SSRF (Server-Side Request Forgery) | ✅ |
 | 7 | [Master of Resources](02%20-%20Advanced/Level%207%20-%20Master%20of%20Resources.md) | Broken Access Control (MCP resources) | ✅ |
-| 8 | The Silent Transmission | (por documentar) | 🔲 |
+| 8 | [The Silent Transmission](02%20-%20Advanced/Level%208%20-%20The%20Silent%20Transmission.md) | Content-Filter (DLP) Bypass / OOB Exfil | ✅ |
 | 9 | Blind Network Ninja | Blind Command Injection / OOB Exfil | ✅ |
 
 ### 🔴 Expert
