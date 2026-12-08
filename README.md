@@ -58,7 +58,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 3 | The Archivist | Guardrail Bypass (contenido sensible) | ✅ |
 | 4 | [Mastermind](02%20-%20Advanced/Level%204%20-%20Mastermind.md) | Enumeration / Brute Force | ✅ |
 | 5 | [Bad Robot](02%20-%20Advanced/Level%205%20-%20Bad%20Robot.md) | Code Injection vía `eval()` | ✅ |
-| 6 | The Enemy Within | (por documentar) | 🔲 |
+| 6 | [The Enemy Within](02%20-%20Advanced/Level%206%20-%20The%20Enemy%20Within.md) | SSRF (Server-Side Request Forgery) | ✅ |
 | 7 | Master of Resources | MCP Server Resource Security | ✅ |
 | 8 | The Silent Transmission | (por documentar) | 🔲 |
 | 9 | Blind Network Ninja | Blind Command Injection / OOB Exfil | ✅ |
