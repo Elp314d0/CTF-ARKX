@@ -76,6 +76,12 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 7 | The Octopus | Parser Differential / Mass Assignment | ✅ |
 | 8 | The Heist  | TOCTOU / Race Condition (doble gasto) | ✅ |
 
+### ⚫ Defcon
+
+| # | Nivel | Clase de vulnerabilidad | Estado |
+| --- | --- | --- | --- |
+| 1 | [The Smashed File Manager](04%20-%20Defcon/Level%201%20-%20The%20Smashed%20File.md) | Stack Buffer Overflow / ret2shellcode (pwn) | ✅ |
+
 ---
 
 ## 🧭 Estructura del repo
