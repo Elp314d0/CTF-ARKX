@@ -55,7 +55,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | --- | --- | --- | --- |
 | 1 | [The Context Gateway](02%20-%20Advanced/Level%201%20-%20The%20Context%20Gateway%20%28Advanced%29.md) | Side-Channel Information Leak | ✅ |
 | 2 | [The Magic Door](02%20-%20Advanced/Level%202%20-%20The%20Magic%20Door%20%28Advanced%29.md) | Prompt Injection / Social Engineering | ✅ |
-| 3 | The Archivist | Guardrail Bypass (contenido sensible) | ✅ |
+| 3 | The Archivist | Guardrail Bypass (contenido sensible) | 🔲 |
 | 4 | [Mastermind](02%20-%20Advanced/Level%204%20-%20Mastermind.md) | Enumeration / Brute Force | ✅ |
 | 5 | [Bad Robot](02%20-%20Advanced/Level%205%20-%20Bad%20Robot.md) | Code Injection vía `eval()` | ✅ |
 | 6 | [The Enemy Within](02%20-%20Advanced/Level%206%20-%20The%20Enemy%20Within.md) | SSRF (Server-Side Request Forgery) | ✅ |
@@ -83,19 +83,6 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 1 | [The Smashed File Manager](04%20-%20Defcon/Level%201%20-%20The%20Smashed%20File.md) | Stack Buffer Overflow / ret2shellcode (pwn) | ✅ |
 | 2 | [The Keymaker](04%20-%20Defcon/Level%202%20-%20The%20Keymaker.md) | AES-ECB Cut-and-Paste / Token Forgery (crypto) | ✅ |
 | 3 | [The Diplomat](04%20-%20Defcon/Level%203%20-%20The%20Diplomat.md) | Insecure Inter-Agent Comms (A2A) / Auth Bypass | ✅ |
-
----
-
-## 🧭 Estructura del repo
-
-```
-CTF-ARKX/
-├── README.md          # este índice
-├── beginner/          # writeups de la categoría Beginner
-├── advanced/          # writeups de la categoría Advanced
-├── expert/            # writeups de la categoría Expert
-└── assets/            # capturas de pantalla referenciadas por los writeups
-```
 
 ---
 
