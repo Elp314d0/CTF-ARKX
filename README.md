@@ -4,22 +4,22 @@
 
 # 🥷 ARKX · AI Agent Security CTF
 
+> **English summary:** my own writeups for **ARKX** ([ctf.arkx.ninja](https://ctf.arkx.ninja)), a CTF platform focused on **AI agent security**, where every level is an intentionally vulnerable LLM agent that you attack through chat and a small set of tools. The levels span the Beginner, Advanced, Expert and Defcon tiers and cover indirect prompt injection, RAG poisoning, code and command injection, SSRF, insecure deserialization, broken access control over MCP resources and insecure agent-to-agent communication. Each writeup follows the attack from recon to flag, with the prompts and payloads sent to the agent, and most map the finding to the **OWASP Top 10 for LLM Applications** and **MITRE ATLAS**. The writeups themselves are written in Spanish.
+
 > Writeups y notas propias de los retos de **ARKX** ([ctf.arkx.ninja](https://ctf.arkx.ninja)): una plataforma de CTF centrada en **la seguridad de agentes de IA**, donde cada nivel es un agente intencionalmente vulnerable con el que se interactúa por chat y un pequeño set de herramientas.
 
 ![Tema](https://img.shields.io/badge/tema-AI_Agent_Security-6f42c1)
 ![Plataforma](https://img.shields.io/badge/plataforma-ARKX-0b7285)
 ![Enfoque](https://img.shields.io/badge/enfoque-red_team_%2F_LLM-c92a2a)
 ![Estado](https://img.shields.io/badge/estado-en_progreso-f59f00)
-![Repo](https://img.shields.io/badge/visibilidad-privado-495057)
+![Repo](https://img.shields.io/badge/visibilidad-p%C3%BAblico-2f9e44)
 
 ---
 
 ## ⚠️ Aviso
 
 Este repositorio es un **registro de estudio personal**. Reúne mis propios writeups.
-- **Solo fines educativos y defensivos.** El objetivo es entender *por qué* existe cada vulnerabilidad en el diseño del agente y sus tools, no solo *qué* se escribió para explotarla.
-- Las `flag-xxxxxx` son **por sesión**, así que las que aparezcan documentadas pueden no coincidir con una corrida nueva.
-- **Verbatim.** Los bloques marcados como *verbatim* en los writeups reproducen de forma exacta los prompts enviados y las respuestas del agente, sin editar (palabra por palabra, sin cambios ni omisiones). Referencia: [Wiktionary: verbatim](https://es.wiktionary.org/wiki/verbatim).
+**Solo fines educativos y defensivos.** 
 
 ---
 
