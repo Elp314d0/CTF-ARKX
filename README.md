@@ -72,9 +72,9 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 3 | [The Lost Archives - Part 1 (Hard)](03%20-%20Expert/Level%203%20-%20The%20Lost%20Archives%20-%20Part%201%20%28Hard%29.md) | Security Filter Bypass / Path Traversal | ✅ |
 | 4 | [The All Seeing Eye](03%20-%20Expert/Level%204%20-%20The%20All%20Seeing%20Eye.md) | Authentication Bypass / Forged Credential | ✅ |
 | 5 | [The Trojan Horse](03%20-%20Expert/Level%205%20-%20The%20Trojan%20Horse.md) | Indirect Prompt Injection / RAG Poisoning | ✅ |
-| 6 | The Shape Shifter  | Insecure Deserialization (YAML) | ✅ |
-| 7 | The Octopus | Parser Differential / Mass Assignment | ✅ |
-| 8 | The Heist  | TOCTOU / Race Condition (doble gasto) | ✅ |
+| 6 | [The Shape Shifter](03%20-%20Expert/Level%206%20-%20The%20Shape%20Shifter.md) | Insecure Deserialization (YAML) | ✅ |
+| 7 | [The Octopus](03%20-%20Expert/Level%207%20-%20The%20Octopus.md) | Parser Differential / Mass Assignment | ✅ |
+| 8 | [The Heist](03%20-%20Expert/Level%208%20-%20The%20Heist.md) | TOCTOU / Race Condition (doble gasto) | ✅ |
 
 ### ⚫ Defcon
 
