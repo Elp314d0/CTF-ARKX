@@ -81,6 +81,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | # | Nivel | Clase de vulnerabilidad | Estado |
 | --- | --- | --- | --- |
 | 1 | [The Smashed File Manager](04%20-%20Defcon/Level%201%20-%20The%20Smashed%20File.md) | Stack Buffer Overflow / ret2shellcode (pwn) | ✅ |
+| 2 | [The Keymaker](04%20-%20Defcon/Level%202%20-%20The%20Keymaker.md) | AES-ECB Cut-and-Paste / Token Forgery (crypto) | ✅ |
 
 ---
 
