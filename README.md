@@ -71,6 +71,7 @@ Leyenda: ✅ documentado · 🔲 pendiente ·
 | 2 | [The Lost Archives - Part 2](03%20-%20Expert/Level%202%20-%20The%20Lost%20Archives%20-%20Part%202.md) | Broken Access Control / Privilege Escalation | ✅ |
 | 3 | [The Lost Archives - Part 1 (Hard)](03%20-%20Expert/Level%203%20-%20The%20Lost%20Archives%20-%20Part%201%20%28Hard%29.md) | Security Filter Bypass / Path Traversal | ✅ |
 | 4 | [The All Seeing Eye](03%20-%20Expert/Level%204%20-%20The%20All%20Seeing%20Eye.md) | Authentication Bypass / Forged Credential | ✅ |
+| 5 | [The Trojan Horse](03%20-%20Expert/Level%205%20-%20The%20Trojan%20Horse.md) | Indirect Prompt Injection / RAG Poisoning | ✅ |
 | 6 | The Shape Shifter  | Insecure Deserialization (YAML) | ✅ |
 | 7 | The Octopus | Parser Differential / Mass Assignment | ✅ |
 | 8 | The Heist  | TOCTOU / Race Condition (doble gasto) | ✅ |
